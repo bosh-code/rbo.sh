@@ -1,0 +1,85 @@
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-size-adjust: from-font;
+  line-height: 1.5;
+  min-height: 100vh;
+  min-height: 100dvh;
+  text-rendering: auto;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background: #242424;
+  align-items: center;
+  justify-content: center;
+}
+
+#ascii-bg {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  /* padding: 0; */
+  font-family: monospace;
+  font-size: clamp(0.6rem, 1.2vw, 0.9rem);
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#title {
+  /* position: relative; */
+  font-family: monospace;
+  /* color: #fff; */
+  font-size: clamp(1.5rem, 5vw, 4rem);
+  z-index: 1;
+}
+
+.scanlines {
+  position: relative;
+}
+
+.scanlines:before {
+  background: repeating-linear-gradient(
+    180deg,
+    transparent 0,
+    transparent 2px,
+    rgba(0, 0, 0, 0.3) 0,
+    rgba(0, 0, 0, 0.3) 4px
+  );
+  content: "";
+  inset: 0;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  position: absolute;
+  z-index: 10;
+}
+
+.vignette {
+  position: relative;
+}
+
+.vignette:after {
+  background: radial-gradient(ellipse at center, transparent 50%, rgba(0, 0, 0, 0.45) 80%, rgba(0, 0, 0, 0.85) 100%);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 10;
+}
+
+.chromatic {
+  text-shadow:
+    -1.5px 0 rgba(255, 0, 0, 0.45),
+    1.5px 0 rgba(0, 255, 255, 0.45);
+}

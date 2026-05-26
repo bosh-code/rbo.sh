@@ -1,0 +1,61 @@
+@font-face {
+  font-family: 'ClashDisplay-Extralight';
+  src: url('woff2/ClashDisplay-Extralight.woff2') format('woff2');
+  font-weight: 200;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClashDisplay-Light';
+  src: url('woff2/ClashDisplay-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClashDisplay-Regular';
+  src: url('woff2/ClashDisplay-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClashDisplay-Medium';
+  src: url('woff2/ClashDisplay-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClashDisplay-Semibold';
+  src: url('woff2/ClashDisplay-Semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'ClashDisplay-Bold';
+  src: url('woff2/ClashDisplay-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+/**
+* available axes:
+* 'wght' 200.0 - 700.0
+*/
+@font-face {
+  font-family: 'ClashDisplay-Variable';
+  src: url('woff2/ClashDisplay-Variable.woff2') format('woff2');
+  font-variation-settings: 'wght' 700.0;
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: normal;
+}
+

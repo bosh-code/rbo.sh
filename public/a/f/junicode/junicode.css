@@ -1,0 +1,27 @@
+@font-face {
+  font-family: 'Junicode';
+  src: url('woff2/Junicode.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Junicode';
+  src: url('woff2/Junicode-Italic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Junicode';
+  src: url('woff2/Junicode-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Junicode';
+  src: url('woff2/Junicode-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
